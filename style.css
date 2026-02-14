@@ -1,0 +1,118 @@
+body {
+
+    background-color: #dcd8c5;
+    font-family: 'Poppins', sans-serif;
+    margin:0;
+    padding:0;
+    h1, h2, h3{
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+    }
+}
+header{
+    color:black; padding:20px; text-align:center;
+}
+h1{
+    color:purple;
+    text-align: center;
+    margin:5px;
+
+}
+h2{
+    color:darkblue;
+    margin-top: 30px;
+}
+img{
+    border-radius: 10px;
+    margin-top: 20px;
+}
+li{
+    margin-bottom: 8px;
+}
+p{
+    color:black;
+    font-size: 18px;
+}
+nav{
+    margin-top: 15px;
+}
+nav a{
+    text-decoration: none;
+    margin-right: 20px;
+    color:white;
+    border-radius: 5px;
+    margin: 5px;
+    background-color: purple;
+    padding: 8px 15px;
+    display: inline-block;
+    text-align: center;
+}
+nav a:hover{
+    background-color: darkviolet;
+}
+h3{
+    color: darkblue;
+}
+section{
+    background-color: white;
+    margin:30px auto;
+    padding:20px;
+    width:80%;
+    border-radius:10px;
+    box-shadow: 0px 4px 10px rgba(0 ,0,0,0.1);
+
+}
+img{
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+footer{
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding:15px;
+    margin-top: 40px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+}
+nav a {
+    background-color: purple;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;   
+}
+
+nav a:hover {
+    background-color: deeppink;
+    transform: scale(1.1);
+}
+html{
+    scroll-behavior: smooth;
+}
+button,input[type="submit"]{
+  background-color: purple;
+  border:none;
+  border-radius:8px;
+  color:white;
+  padding:8px 15px;
+  cursor:pointer;
+  transition: 0.3s;
+}
+button:hover{
+    background-color: deeppink;
+    transform:scale(1.05);
+}
+section:hover{
+    transform:translate(-5px);
+}
+@media (max-width:768px){
+    section{
+        width:95%;
+    }
+}
